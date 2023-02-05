@@ -10,7 +10,7 @@ Functions available here:
 
 # Detailed Description of Functions
 
-I've shared a more detailed usage described below.
+More detailed usage description are provided below.
 
 ### `calculate_rscu`
 
