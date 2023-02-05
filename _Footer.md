@@ -1,1 +1,1 @@
-&copy; Souradipto Choudhuri 2023
+&copy; 2023 Souradipto Choudhuri
