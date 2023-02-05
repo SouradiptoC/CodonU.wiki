@@ -1,1 +1,1 @@
-&copy; 2023 Souradipto Choudhuri
+<p align="center">&copy; 2023 Souradipto Choudhuri</p>
