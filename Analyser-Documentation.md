@@ -1,6 +1,6 @@
 # Analyzer
 
-This is documentation for analyzer package.
+The analyzer package is designed for data analyzing as the name suggests. This is the documentation for the analyzer package.
 Functions available here:
 
 - [calculate_rscu](#calculate_rscu)
@@ -10,7 +10,7 @@ Functions available here:
 
 # Detailed Description of Functions
 
-More detailed usage description are provided below.
+I've shared a more detailed usage described below.
 
 ### `calculate_rscu`
 
@@ -49,7 +49,7 @@ details [click here](https://doi.org/10.1016/S0021-9258(19)81068-2).
 - `gene_analysis`: Option if gene analysis (True) or genome analysis (False) (optional)
 
 The function returns dictionary containing amino acid and cbi value, optimal codon pairs, if `gene_analysis` is false.
-Else it will return the dictionary containing gene name and the dictionary which contains amino acid and cbi value,
+Otherwise, it will return the dictionary containing the gene name and the dictionary containing amino acid and cbi value,
 optimal codon pairs.
 
 ### `calculate_enc`
